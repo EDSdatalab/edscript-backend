@@ -1,0 +1,22 @@
+{
+  "name": "edscript-backend",
+  "version": "1.0.0",
+  "description": "Motor de dados para o desafio EDScript",
+  "type": "module",
+  "main": "server.ts",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@fastify/cors": "^9.0.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.4.0",
+    "fastify": "^4.26.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
